@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%= title %> | Sean Seah</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header>
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="/">SeanSeah</a>
+    <ul>
+      <li><a href="/" class="<%= active === 'home' ? 'active' : '' %>">Home</a></li>
+      <li><a href="/about" class="<%= active === 'about' ? 'active' : '' %>">About</a></li>
+      <li><a href="/portfolio" class="<%= active === 'portfolio' ? 'active' : '' %>">Portfolio</a></li>
+      <li><a href="/contact" class="<%= active === 'contact' ? 'active' : '' %>">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>

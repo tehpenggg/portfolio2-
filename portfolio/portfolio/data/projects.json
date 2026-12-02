@@ -1,0 +1,32 @@
+[
+  {
+    "id": "project-1",
+    "title": "project 1",
+    "category": "Web Dev",
+    "featured": true,
+    "image": "/images/project1.png",
+    "description": "Describe what this project is, who it is for and what problem it solves.",
+    "contributed": "Describe your role and what you personally built or designed.",
+    "github": "https://github.com"
+  },
+  {
+    "id": "project-2",
+    "title": "project 2",
+    "category": "UI/UX",
+    "featured": true,
+    "image": "/images/project2.png",
+    "description": "Describe what this project is, who it is for and what problem it solves.",
+    "contributed": "Describe your role and what you personally built or designed.",
+    "github": "https://github.com"
+  },
+  {
+    "id": "project-3",
+    "title": "project 3",
+    "category": "Others",
+    "featured": true,
+    "image": "/images/project3.png",
+    "description": "Describe what this project is, who it is for and what problem it solves.",
+    "contributed": "Describe your role and what you personally built or designed.",
+    "github": "https://github.com"
+  }
+]

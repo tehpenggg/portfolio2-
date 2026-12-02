@@ -1,0 +1,19 @@
+<%- include('partials/header', { title: 'Portfolio', active: 'portfolio' }) %>
+<section>
+  <h1 class="title">My projects</h1>
+  <div class="filters" role="group" aria-label="Filter projects">
+    <% ['All', 'UI/UX', 'Web Dev', 'Others'].forEach(c => { %>
+      <a class="btn" href="/portfolio<%= c === 'All' ? '' : '?category=' + encodeURIComponent(c) %>"
+         aria-current="<%= selected === c %>"><%= c %></a>
+    <% }) %>
+  </div>
+  <div class="grid" id="proj-grid">
+    <% if (projects.length === 0) { %>
+      <p>No projects in this category yet.</p>
+    <% } %>
+    <% projects.forEach(p => { %>
+      <%- include('partials/project-card', { p }) %>
+    <% }) %>
+  </div>
+</section>
+<%- include('partials/footer') %>

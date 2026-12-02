@@ -1,0 +1,28 @@
+<%- include('partials/header', { title: 'Home', active: 'home' }) %>
+<section>
+  <div class="hero">
+    <div>
+      <h1>Hi, I am Sean Seah</h1>
+      <p>Year 2 IT Student and Web Developer at Republic Polytechnic</p>
+      <div class="btns">
+        <a class="btn" href="/portfolio">VIEW PROJECTS</a>
+        <a class="btn" href="/contact">CONTACT HERE</a>
+      </div>
+    </div>
+    <!-- Replace with your own photo -->
+    <img src="/images/sean-hero.jpg" alt="Photo of Sean Seah">
+  </div>
+
+  <div class="card who">
+    <h2>Who I am</h2>
+    <p>I am a Year 2 Republic Polytechnic student. Replace this with a short introduction about your interests, strengths and what you are looking for.</p>
+  </div>
+
+  <h2 class="section-title" style="text-align:left">FEATURED PROJECTS</h2>
+  <div class="grid">
+    <% projects.filter(p => p.featured).forEach(p => { %>
+      <%- include('partials/project-card', { p }) %>
+    <% }) %>
+  </div>
+</section>
+<%- include('partials/footer') %>
