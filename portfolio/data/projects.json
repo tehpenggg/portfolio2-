@@ -1,13 +1,18 @@
 [
   {
     "id": "project-1",
-    "title": "project 1",
+    "title": "Accommodation Booking Website",
     "category": "Web Dev",
     "featured": true,
-    "image": "/images/project1.png",
-    "description": "Describe what this project is, who it is for and what problem it solves.",
-    "contributed": "Describe your role and what you personally built or designed.",
-    "github": "https://github.com"
+    "images": [
+    "/images/project1.png",
+    "/images/project1_edit1.png",
+    "/images/project1_edit2.png",
+    "/images/project1_profile.png"
+    ],
+    "description": "StayWay is a full-stack accommodation listing and booking web app built by a team of 5. Guests can browse and search accommodations, book stays, leave reviews and save their favourites. Admins can manage listings and bookings, and view analytics to keep track of how the platform is being used.",
+    "contributed": "I built the admin listing-management pages for editing, updating and deleting accommodations. These include multi-image upload using Multer, and the ability to choose a cover photo for each listing. I also implemented profile editing, with an optional password change and clear success and error messages so users know whether their changes went through.",
+    "github": "https://github.com/raphael-rp/TEAM2_CA2"
   },
   {
     "id": "project-2",

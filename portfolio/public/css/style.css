@@ -50,12 +50,12 @@ h1,h2,h3{line-height:1.15}
 .about{display:grid;grid-template-columns:1fr;gap:20px}
 .about img{width:100%;max-width:320px;aspect-ratio:1;object-fit:cover;background:var(--nav)}
 .about .card{padding:24px;display:flex;align-items:center;color:var(--muted)}
-.skills-row{display:grid;grid-template-columns:1fr;gap:14px;align-items:stretch;margin-bottom:28px}
-.skills-row h3{font-size:1.1rem;align-self:center}
-.skill{padding:16px;min-height:96px;text-align:center}
-.skill b{display:block;font-weight:500;font-size:1.2rem}
-.skill span{color:var(--muted);font-size:.95rem}
-.skill-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.skill-card{padding:20px}
+.skill-card h3{font-size:1.15rem;margin-bottom:6px}
+.skill-card p{color:var(--muted);font-size:.95rem}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips li{background:rgba(56,189,248,.15);color:var(--btn);border-radius:999px;padding:4px 14px;font-size:.9rem;font-weight:500}
 
 /* PORTFOLIO */
 .filters{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:32px}

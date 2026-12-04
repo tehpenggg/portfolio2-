@@ -2,7 +2,19 @@
 <section>
   <div class="detail">
     <h1 class="title">PROJECT DETAILS</h1>
-    <img src="<%= project.image %>" alt="Screenshot of <%= project.title %>">
+    <% const slides = project.images && project.images.length ? project.images : [project.image]; %>
+<div class="carousel" aria-roledescription="carousel" aria-label="Screenshots of <%= project.title %>">
+  <div class="track">
+    <% slides.forEach((src, i) => { %>
+      <img src="<%= src %>" alt="<%= project.title %> screenshot <%= i + 1 %> of <%= slides.length %>">
+    <% }) %>
+  </div>
+  <% if (slides.length > 1) { %>
+    <button class="car-btn prev" aria-label="Previous image">&#8249;</button>
+    <button class="car-btn next" aria-label="Next image">&#8250;</button>
+  <% } %>
+</div>
+<script src="/js/carousel.js"></script>
     <p><b>Description:</b> <%= project.description %></p>
     <p><b>What I contributed:</b> <%= project.contributed %></p>
     <p><b>Github link:</b> <a href="<%= project.github %>" target="_blank" rel="noopener"><%= project.github %></a></p>
